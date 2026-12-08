@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blush Scientific Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <header class="page-header">
+      <div class="heading-pill">
+        <span class="heading-dot" aria-hidden="true"></span>
+        <span>Blush Math Studio</span>
+      </div>
+      <h1 class="main-heading">Pink Scientific Calculator</h1>
+      <p class="sub-heading">Trigonometry in degrees, logarithms, powers &amp; constants</p>
+    </header>
+
+    <section class="calculator" aria-label="Pink Scientific Calculator">
+      <div class="calc-top-bar">
+        <span class="calc-brand">
+          <span class="brand-heart" aria-hidden="true">&#10022;</span>
+          Scientific
+        </span>
+        <span class="mode-badge" title="Trigonometric functions use degrees">DEG</span>
+      </div>
+
+      <div class="display" role="region" aria-label="Calculator display">
+        <div id="expression" class="expression" aria-live="off">0</div>
+        <div id="result" class="result" aria-live="polite">0</div>
+      </div>
+
+      <div class="keypad" role="group" aria-label="Scientific calculator buttons">
+        <!-- Scientific Functions Section (5 columns) -->
+        <div class="sci-grid">
+          <button type="button" class="btn btn-op btn-sci" data-insert="sin(" aria-label="Sine">sin</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert="cos(" aria-label="Cosine">cos</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert="tan(" aria-label="Tangent">tan</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert="log(" aria-label="Logarithm base 10">log</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert="ln(" aria-label="Natural logarithm">ln</button>
+
+          <button type="button" class="btn btn-op btn-sci" data-action="square" aria-label="Square">x&sup2;</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert="√(" aria-label="Square root">&radic;</button>
+          <button type="button" class="btn btn-op btn-sci" data-operator="^" aria-label="Power x to the power y">x&#696;</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert="(" aria-label="Open bracket">(</button>
+          <button type="button" class="btn btn-op btn-sci" data-insert=")" aria-label="Close bracket">)</button>
+
+          <button type="button" class="btn btn-op btn-const" data-insert="π" aria-label="Pi">&pi;</button>
+          <button type="button" class="btn btn-op btn-const" data-insert="e" aria-label="Euler's number">e</button>
+          <button type="button" class="btn btn-op btn-sci" data-action="percent" aria-label="Percentage">%</button>
+          <button type="button" class="btn btn-op btn-danger" data-action="clear" aria-label="All Clear">AC</button>
+          <button type="button" class="btn btn-op btn-danger" data-action="delete" aria-label="Delete">DEL</button>
+        </div>
+
+        <!-- Standard Numeric & Basic Operations Section (4 columns) -->
+        <div class="main-grid">
+          <button type="button" class="btn btn-num" data-digit="7">7</button>
+          <button type="button" class="btn btn-num" data-digit="8">8</button>
+          <button type="button" class="btn btn-num" data-digit="9">9</button>
+          <button type="button" class="btn btn-op btn-basic-op" data-operator="÷" aria-label="Divide">&divide;</button>
+
+          <button type="button" class="btn btn-num" data-digit="4">4</button>
+          <button type="button" class="btn btn-num" data-digit="5">5</button>
+          <button type="button" class="btn btn-num" data-digit="6">6</button>
+          <button type="button" class="btn btn-op btn-basic-op" data-operator="×" aria-label="Multiply">&times;</button>
+
+          <button type="button" class="btn btn-num" data-digit="1">1</button>
+          <button type="button" class="btn btn-num" data-digit="2">2</button>
+          <button type="button" class="btn btn-num" data-digit="3">3</button>
+          <button type="button" class="btn btn-op btn-basic-op" data-operator="-" aria-label="Subtract">&minus;</button>
+
+          <button type="button" class="btn btn-num" data-digit="0">0</button>
+          <button type="button" class="btn btn-num" data-action="decimal" aria-label="Decimal point">.</button>
+          <button type="button" class="btn btn-op btn-basic-op" data-operator="+" aria-label="Add">+</button>
+          <button type="button" class="btn btn-op btn-equals" data-action="equals" aria-label="Equals">=</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
